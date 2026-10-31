@@ -28,7 +28,7 @@ Example.lua             full working example — copy, strip, go
 ## Quick start
 
 ```lua
-local repo = "https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/"
+local repo = "https://raw.githubusercontent.com/nervement/Library/main/"
 
 local Library      = loadstring(game:HttpGet(repo .. "Library.lua"))()
 local ThemeManager  = loadstring(game:HttpGet(repo .. "Addons/ThemeManager.lua"))()
