@@ -1,17 +1,7 @@
--- Example script for this fork of Obsidian UI
--- Based on https://github.com/mstudio45/LinoriaLib/blob/main/Example.lua style examples
--- Adjusted to match THIS library's actual API (some methods present in other
--- Obsidian forks, like Library.KeybindMenu:SetVisibilityControl, do not exist here)
-
-local repo = "https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/"
+local repo = "https://raw.githubusercontent.com/nervement/Library/main/"
 local Library = loadstring(game:HttpGet(repo .. "Library.lua"))()
 local ThemeManager = loadstring(game:HttpGet(repo .. "Addons/ThemeManager.lua"))()
 local SaveManager = loadstring(game:HttpGet(repo .. "Addons/SaveManager.lua"))()
-
--- If you're testing locally with the split files instead of GitHub:
--- local Library = loadstring(readfile("Library.lua"))()
--- local ThemeManager = loadstring(readfile("Addons/ThemeManager.lua"))()
--- local SaveManager = loadstring(readfile("Addons/SaveManager.lua"))()
 
 local Options = Library.Options
 local Toggles = Library.Toggles
