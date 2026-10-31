@@ -2,8 +2,7 @@
 
 # Obsidian UI
 
-A clean, draggable, keybind-driven UI library for Roblox.
-Split into separate files so you can host, version and update each piece independently.
+forked obs ui xD
 
 ![Lua](https://img.shields.io/badge/Lua-Luau-blue?logo=lua&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Roblox-000000?logo=roblox&logoColor=white)
