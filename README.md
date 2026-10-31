@@ -16,12 +16,12 @@ forked obs ui xD
 ## Structure
 
 ```
-Library.lua            core library — windows, tabs, elements, cursor, tooltips
+Library.lua            core library - windows/tabs/elements/cursor/tooltips
 Addons/
   ├─ ThemeManager.lua   theme save/load, built-in color schemes, contrast checker
   ├─ SaveManager.lua    config save/load, autoload, per-game config folders
   └─ Icons.lua          Lucide icon spritesheets
-Example.lua             full working example — copy, strip, go
+Example.lua             full working example ( maybe )
 ```
 
 ## Credits
