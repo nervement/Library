@@ -28,7 +28,7 @@ Example.lua             full working example — copy, strip, go
 ## Quick start
 
 ```lua
-local repo = "https://raw.githubusercontent.com/nervement/Library/main/"
+local repo = "https://raw.githubusercontent.com/nervement/libr/main/"
 
 local Library      = loadstring(game:HttpGet(repo .. "Library.lua"))()
 local ThemeManager  = loadstring(game:HttpGet(repo .. "Addons/ThemeManager.lua"))()
@@ -91,4 +91,8 @@ See **[Example.lua](Example.lua)** for a complete walkthrough of every element.
 
 ## Credits
 
-Based on the Obsidian UI library structure, originally inspired by [LinoriaLib](https://github.com/mstudio45/LinoriaLib).
+- Based on the Obsidian UI library
+- Structure/examples inspired by [Obsidian Ui](https://github.com/deividcomsono/Obsidian/blob/main/Library.lua)
+- Lucide icons via [lucide-roblox](https://github.com/mstudio45/lucide-roblox)
+- Made by [nervement]
+- Discord: [Click>](https://discord.gg/C6XJdUA3r)
